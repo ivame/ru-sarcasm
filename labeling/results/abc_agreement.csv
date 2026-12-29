@@ -1,0 +1,4 @@
+pair,valid_samples,matches,disagreements,agreement_pct
+A vs B,1000,878,122,87.8
+A vs C,1000,849,151,84.9
+B vs C,1000,888,112,88.8

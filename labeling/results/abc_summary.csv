@@ -1,0 +1,4 @@
+mode,name,samples,successful,errors,seconds,dialogs_per_sec,mean_latency,p95_latency,mean_completion_tokens,sarcasm_count,non_sarcasm_count,uncertain_count
+A,label_only,1000,1000,0,18.841880,53.073261,5.886600,7.260088,2.041,230,729,41
+B,label_then_reason,1000,1000,0,73.331730,13.636662,22.981833,28.926025,60.983,152,848,0
+C,reason_then_label,1000,1000,0,76.719124,13.034560,24.006527,30.350239,64.193,157,825,18

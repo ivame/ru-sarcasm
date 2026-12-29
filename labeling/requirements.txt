@@ -1,0 +1,5 @@
+# Client / preprocessing dependencies. Actual installed versions unavailable.
+pandas
+pyarrow
+openai
+tqdm

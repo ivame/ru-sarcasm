@@ -1,0 +1,3 @@
+# Provenance
+
+These three CSV files are transcriptions of actual console output supplied in the conversation, not newly executed benchmarks or original server exports. The A/B/C experiment was run on 1,000 dialogues sampled with seed 42. The console report listed output directory experiments/20261228_231704. Use the actual server exports if available. The first batching run used 100 dialogues, subsequent runs 1,000; the last run changed the output token limit, so these are indicative speed tests rather than a strictly controlled ablation. The ABC benchmark has no gold labels. final_stats.json was exported separately from the actual SQLite checkpoint. Agreement is not accuracy.
